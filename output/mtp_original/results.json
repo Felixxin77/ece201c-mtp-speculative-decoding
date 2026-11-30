@@ -1,0 +1,66 @@
+{
+  "hardware_config": "configs/hardware-config/course_project/a100_80GB_1gpu.yaml",
+  "base_model_config": "configs/model-config/course_project/mimo_7b_inf.yaml",
+  "runs": [
+    {
+      "batch": 32,
+      "prompt": 2048,
+      "output": 128,
+      "guesses": 0,
+      "accept_prob": null,
+      "prefill_seconds": 3.8216670051085235,
+      "decode_seconds": 2.456695407487201,
+      "first_token_seconds": 3.8407096341983045,
+      "decode_ms_per_token": 19.192932870993758,
+      "decode_tokens_per_second": 1667.2803586137445,
+      "peak_gib": 41.712890625,
+      "fits_gpu": true,
+      "speedup": 1.0
+    },
+    {
+      "batch": 32,
+      "prompt": 2048,
+      "output": 256,
+      "guesses": 0,
+      "accept_prob": null,
+      "prefill_seconds": 3.8216670051085235,
+      "decode_seconds": 4.952475724880244,
+      "first_token_seconds": 3.8407096341983045,
+      "decode_ms_per_token": 19.34560830031345,
+      "decode_tokens_per_second": 1654.1221916232798,
+      "peak_gib": 41.712890625,
+      "fits_gpu": true,
+      "speedup": 1.0
+    },
+    {
+      "batch": 64,
+      "prompt": 2048,
+      "output": 128,
+      "guesses": 0,
+      "accept_prob": null,
+      "prefill_seconds": 7.6373720293258085,
+      "decode_seconds": 3.3575088947867977,
+      "first_token_seconds": 7.663301960003905,
+      "decode_ms_per_token": 26.230538240521856,
+      "decode_tokens_per_second": 2439.904183938191,
+      "peak_gib": 69.228515625,
+      "fits_gpu": true,
+      "speedup": 1.0
+    },
+    {
+      "batch": 64,
+      "prompt": 2048,
+      "output": 256,
+      "guesses": 0,
+      "accept_prob": null,
+      "prefill_seconds": 7.6373720293258085,
+      "decode_seconds": 6.793187609385274,
+      "first_token_seconds": 7.663301960003905,
+      "decode_ms_per_token": 26.535889099161228,
+      "decode_tokens_per_second": 2411.8279874037826,
+      "peak_gib": 69.228515625,
+      "fits_gpu": true,
+      "speedup": 1.0
+    }
+  ]
+}
